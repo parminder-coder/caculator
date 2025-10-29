@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="display.css" />
+    <title>Document</title>    
+  </head>
+  <body>    
+    <div class="calc">
+      <div class="row">
+        <p id="display"></p>
+      </div>
+      <div class="row">
+        <button id="clear_all">CR</button>
+        <button id="clear_one" value="c">C</button>
+        <button class="operator" value="%">%</button>
+        <button class="operator" value="*">X</button>
+      </div>
+
+      <div class="row">
+        <button class="operand" value="7">7</button>
+        <button class="operand" value="8">8</button>
+        <button class="operand" value="9">9</button>
+        <button class="operator" value="/">/</button>
+      </div>
+
+      <div class="row">
+        <button class="operand" value="4">4</button>
+        <button class="operand" value="5">5</button>
+        <button class="operand" value="6">6</button>
+        <button class="operator" value="-">-</button>
+      </div>
+
+      <div class="row">
+        <button class="operand" value="1">1</button>
+        <button class="operand" value="2">2</button>
+        <button class="operand" value="3">3</button>
+        <button class="operator" value="+">+</button>
+      </div>
+
+      <div class="row">
+        <button class="operand" value="0">0</button>
+        <button class="operand" value=".">.</button>
+        <button id="result" value="=">=</button>
+      </div>
+    </div>
+  </body>
+
+  <script src="logic.js"></script>
+</html>
